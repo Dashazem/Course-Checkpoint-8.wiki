@@ -169,3 +169,5 @@ La declaración `for...of` crea un bucle que se repite sobre **objetos iterables
 El siguiente **ejemplo** muestra la diferencia entre un bucle `for...of` y un bucle `for...in`. Mientras que `for...in` itera sobre los nombres de propiedad, `for...of` itera sobre los valores de propiedad:
 
 ![la diferencia entre un bucle for...of y un bucle for...in](https://github.com/Dashazem/Images-for-wiki/blob/main/img17.jpg)
+
+Los bucles en JavaScript se utilizan para ejecutar código repetidamente, automatizando tareas que requieren iteraciones. Por ejemplo, recorrer elementos de un array, imprimir números en secuencia, comprobar condiciones en un formulario, entre otros. Son herramientas fundamentales para la programación, permitiendo repetir tareas de forma eficiente y controlada. 
