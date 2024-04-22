@@ -4,4 +4,6 @@
 
 [¿Qué es una función de flecha?](https://github.com/Dashazem/Course-Checkpoint-8.wiki.git)
 
+[¿Qué es la deconstrucción de variables?](https://github.com/Dashazem/Course-Checkpoint-8.wiki.git)
+
 [¿Qué hace el operador de extensión en JS?](https://github.com/Dashazem/Course-Checkpoint-8.wiki.git)
