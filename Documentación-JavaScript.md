@@ -26,7 +26,7 @@ Cuando se ejecuta un bucle `for`, ocurre lo siguiente:
 En el siguiente ejemplo, la función contiene una instrucción `for` que cuenta el número de opciones seleccionadas en una lista de desplazamiento (el elemento `<select>` de HTML representa un control que proporciona un menú de opciones que permite múltiples selecciones). La instrucción `for` declara la variable `i` y la inicia a `0`. Comprueba que `i` es menor que el número de opciones en el elemento `<select>`, realiza la siguiente instrucción `if` e incrementa `i` después de cada pasada por el bucle.
 
 ### HTML
-![documento HTML](https://imgur.com/ewSnovS)
+![documento HTML](https://github.com/Dashazem/Images-for-wiki/blob/main/img2.png)
 
 ## Declaración `do...while`
 
@@ -34,7 +34,7 @@ La instrucción `do...while` se repite hasta que una condición especificada se 
 
 Una declaración `do...while` tiene el siguiente aspecto:
 
-![Declaración do...while](https://imgur.com/i7yssHf)
+![Declaración do...while](https://github.com/Dashazem/Images-for-wiki/blob/main/img3.jpg)
 
 `exposición` siempre se ejecuta una vez antes de que se verifique la condición. (Para ejecutar varias instrucciones, usa una declaración de bloque (`{ ... }`) para agrupar esas declaraciones).
 
@@ -44,13 +44,13 @@ Si `condición` es `true`, la declaración se ejecuta de nuevo. Al final de cada
 
 En el siguiente ejemplo, el bucle `do` itera al menos una vez y se repite hasta que `i` ya no sea menor que `5`.
 
-![Ejemplo bucle do...while](https://imgur.com/sathqoY)
+![Ejemplo bucle do...while](https://github.com/Dashazem/Images-for-wiki/blob/main/img4.jpg)
 
 ## Declaración `while`
 
 Una declaración `while` ejecuta sus instrucciones siempre que una condición especificada se evalúe como `true`. Una instrucción `while` tiene el siguiente aspecto:
 
-![Declaración while](https://imgur.com/ngKN8QI)
+![Declaración while](https://github.com/Dashazem/Images-for-wiki/blob/main/img5.jpg)
 
 Si la `condición` se vuelve `false`, la instrucción dentro del bucle se deja de ejecutar y el control pasa a la `instrucción` que sigue al bucle.
 
@@ -62,7 +62,7 @@ Para ejecutar varias instrucciones, usa una declaración de bloque (`{ ... }`) p
 
 El siguiente ciclo del `while` se repite siempre que `n` sea menor que `3`:
 
-![Ejemplo1 ciclo while](https://imgur.com/ytCZPDS)
+![Ejemplo1 ciclo while](https://github.com/Dashazem/Images-for-wiki/blob/main/img6.jpg)
 
 Con cada iteración, el bucle incrementa `n` y agrega ese valor a `x`. Por lo tanto, `x` y `n` toman los siguientes valores:
 * 	Después de la primera pasada: `n = 1` y `x = 1`
@@ -75,7 +75,7 @@ Después de completar la tercera pasada, la condición `n < 3` ya no es `true`, 
 
 Evita los bucles infinitos. Asegúrate de que la condición en un bucle eventualmente se convierta en `false`; de lo contrario, el bucle nunca terminará. Las declaraciones en el siguiente bucle `while` se ejecutan indefinidamente porque la condición nunca se vuelve `false`:
 
-![Evita los bucles infinitos](https://imgur.com/dUL2Riq)
+![Evita los bucles infinitos](https://github.com/Dashazem/Images-for-wiki/blob/main/img7.jpg)
 
 ## Declaración `label`
 
@@ -99,7 +99,7 @@ Usa la instrucción `break` para terminar un bucle, `switch` o junto con una dec
 
 La sintaxis de la instrucción `break` se ve así:
 
-![la instrucción break](https://imgur.com/xiLwKh7)
+![la instrucción break](https://github.com/Dashazem/Images-for-wiki/blob/main/img8.jpg)
 
 1. 	La primera forma de la sintaxis termina el bucle envolvente más interno o el `switch`.
 1. 	La segunda forma de la sintaxis termina la instrucción etiquetada específica.
@@ -108,11 +108,11 @@ La sintaxis de la instrucción `break` se ve así:
 
 El siguiente ejemplo recorre en iteración los elementos de un arreglo hasta que encuentra el índice de un elemento cuyo valor es `theValue`:
 
-![ejemplo1](https://imgur.com/0PVJw3N)
+![ejemplo1](https://github.com/Dashazem/Images-for-wiki/blob/main/img9.jpg)
 
 ### Ejemplo 2: romper una etiqueta
 
-![ejemplo2](https://imgur.com/bBOCJNR)
+![ejemplo2](https://github.com/Dashazem/Images-for-wiki/blob/main/img10.jpg)
 
 ## Declaración `continue`
 
@@ -129,7 +129,7 @@ La sintaxis de la instrucción `continue` se parece a la siguiente:
 
 El siguiente ejemplo muestra un bucle `while` con una instrucción `continue` que se ejecuta cuando el valor de `i` es `3`. Por lo tanto, `n` toma los valores `1`, `3`, `7` y `12`.
 
-![bucle while con una instrucción continue](https://imgur.com/QfC5J45)
+![bucle while con una instrucción continue](https://github.com/Dashazem/Images-for-wiki/blob/main/img11.jpg)
 
 ### Ejemplo 2
 
@@ -137,23 +137,23 @@ Una declaración etiquetada `checkiandj` contiene una declaración etiquetada `c
 
 Si `continue` tuviera una etiqueta de `checkiandj`, el programa continuaría en la parte superior de la declaración `checkiandj`.
 
-![ejemplo2 declaración etiquetada](https://imgur.com/undefined)
+![ejemplo2 declaración etiquetada](https://github.com/Dashazem/Images-for-wiki/blob/main/img12.jpg)
 
 ## Declaración `for...in`
 
 La instrucción `for...in` itera una variable especificada sobre todas las propiedades enumerables de un objeto. Para cada propiedad distinta, JavaScript ejecuta las instrucciones especificadas. Una declaración for...in tiene el siguiente aspecto:
 
-![instrucción for...in](https://imgur.com/F9Z2ICn)
+![instrucción for...in](https://github.com/Dashazem/Images-for-wiki/blob/main/img13.jpg)
 
 ### Ejemplo
 
 La siguiente función toma como argumento un objeto y el nombre del objeto. Luego itera sobre todas las propiedades del objeto y devuelve una cadena que enumera los nombres de las propiedades y sus valores.
 
-![función](https://imgur.com/MBctYKS)
+![función](https://github.com/Dashazem/Images-for-wiki/blob/main/img14.jpg)
 
 Para un objeto `car` con propiedades `make` y `model`, `result` sería:
 
-![result](https://imgur.com/Uo8xPjn)
+![result](https://github.com/Dashazem/Images-for-wiki/blob/main/img15.jpg)
 
 ### Arrays
 Aunque puede ser tentador usar esto como una forma de iterar sobre los elementos `Array`, la instrucción `for...in` devolverá el nombre de sus propiedades definidas por el usuario además de los índices numéricos.
@@ -164,8 +164,8 @@ Por lo tanto, es mejor usar un bucle `for` tradicional con un índice numérico 
 
 La declaración `for...of` crea un bucle que se repite sobre **objetos iterables** (incluidos `Array`, `Map` (en-US), `Set`, objetos `arguments` y así sucesivamente), invocando un bucle de iteración personalizado con declaraciones que se ejecutarán para el valor de cada distinta propiedad.
 
-![declaración for...of](https://imgur.com/89KRBa3)
+![declaración for...of](https://github.com/Dashazem/Images-for-wiki/blob/main/img16.jpg)
 
 El siguiente **ejemplo** muestra la diferencia entre un bucle `for...of` y un bucle `for...in`. Mientras que `for...in` itera sobre los nombres de propiedad, `for...of` itera sobre los valores de propiedad:
 
-![la diferencia entre un bucle for...of y un bucle for...in](https://imgur.com/QrYCTrU)
+![la diferencia entre un bucle for...of y un bucle for...in](https://github.com/Dashazem/Images-for-wiki/blob/main/img17.jpg)
