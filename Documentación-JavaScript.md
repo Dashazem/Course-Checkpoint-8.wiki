@@ -8,7 +8,7 @@ Un ciclo `for` se repite hasta que una condición especificada se evalúe como `
 
 Una declaración `for` tiene el siguiente aspecto:
 
-![Declaración for](https://imgur.com/gx4kXy0)
+![Declaración for](https://github.com/Dashazem/Images-for-wiki/blob/main/img1.jpg)
 
 Cuando se ejecuta un bucle `for`, ocurre lo siguiente:
 
