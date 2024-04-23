@@ -1,4 +1,3 @@
-# ¿Qué tipos de bucles hay en JavaScript?
 
 En JavaScript, hay varios tipos de bucles que se utilizan para repetir una serie de instrucciones varias veces. Estos bucles son útiles para simplificar el código y ejecutar tareas de manera eficiente. Los bucles más comunes en JavaScript son los siguientes:
 
