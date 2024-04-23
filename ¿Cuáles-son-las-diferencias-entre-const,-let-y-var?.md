@@ -1,4 +1,4 @@
-# ¿Cuáles son las diferencias entre const, let y var?
+
 
 JavaScript ES6 trajo como una de sus más grandes actualizaciones nuevas formas de declarar variables: let y const; veamos junto a var, cuales son sus diferencias y cuando utilizar cada una de ellas.
 
